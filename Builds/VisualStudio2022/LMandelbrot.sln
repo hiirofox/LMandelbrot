@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio Version 17
+
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LMandelbrot - Standalone Plugin", "LMandelbrot_StandalonePlugin.vcxproj", "{3A36882E-CE6B-6275-3A18-93EF0A323402}"
+	ProjectSection(ProjectDependencies) = postProject
+		{B38FC6C5-93E3-AA74-948B-3B3059577B99} = {B38FC6C5-93E3-AA74-948B-3B3059577B99}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LMandelbrot - VST3", "LMandelbrot_VST3.vcxproj", "{74CC5FE1-9BCE-9792-F9AF-A92BFEAD7196}"
+	ProjectSection(ProjectDependencies) = postProject
+		{B38FC6C5-93E3-AA74-948B-3B3059577B99} = {B38FC6C5-93E3-AA74-948B-3B3059577B99}
+		{5CC4976B-3688-DCA0-D801-3CFB106F538D} = {5CC4976B-3688-DCA0-D801-3CFB106F538D}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LMandelbrot - Shared Code", "LMandelbrot_SharedCode.vcxproj", "{B38FC6C5-93E3-AA74-948B-3B3059577B99}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LMandelbrot - VST3 Manifest Helper", "LMandelbrot_VST3ManifestHelper.vcxproj", "{5CC4976B-3688-DCA0-D801-3CFB106F538D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{74CC5FE1-9BCE-9792-F9AF-A92BFEAD7196}.Debug|x64.ActiveCfg = Debug|x64
+		{74CC5FE1-9BCE-9792-F9AF-A92BFEAD7196}.Debug|x64.Build.0 = Debug|x64
+		{74CC5FE1-9BCE-9792-F9AF-A92BFEAD7196}.Release|x64.ActiveCfg = Release|x64
+		{74CC5FE1-9BCE-9792-F9AF-A92BFEAD7196}.Release|x64.Build.0 = Release|x64
+		{3A36882E-CE6B-6275-3A18-93EF0A323402}.Debug|x64.ActiveCfg = Debug|x64
+		{3A36882E-CE6B-6275-3A18-93EF0A323402}.Debug|x64.Build.0 = Debug|x64
+		{3A36882E-CE6B-6275-3A18-93EF0A323402}.Release|x64.ActiveCfg = Release|x64
+		{3A36882E-CE6B-6275-3A18-93EF0A323402}.Release|x64.Build.0 = Release|x64
+		{B38FC6C5-93E3-AA74-948B-3B3059577B99}.Debug|x64.ActiveCfg = Debug|x64
+		{B38FC6C5-93E3-AA74-948B-3B3059577B99}.Debug|x64.Build.0 = Debug|x64
+		{B38FC6C5-93E3-AA74-948B-3B3059577B99}.Release|x64.ActiveCfg = Release|x64
+		{B38FC6C5-93E3-AA74-948B-3B3059577B99}.Release|x64.Build.0 = Release|x64
+		{5CC4976B-3688-DCA0-D801-3CFB106F538D}.Debug|x64.ActiveCfg = Debug|x64
+		{5CC4976B-3688-DCA0-D801-3CFB106F538D}.Debug|x64.Build.0 = Debug|x64
+		{5CC4976B-3688-DCA0-D801-3CFB106F538D}.Release|x64.ActiveCfg = Release|x64
+		{5CC4976B-3688-DCA0-D801-3CFB106F538D}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
